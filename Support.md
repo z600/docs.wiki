@@ -1,4 +1,7 @@
 # Drohne
+## Vorbereitung
+Flugzone überprüfen und entsperren unter [DJI Fly Safe](https://www.dji.com/de/flysafe/self-unlock)
+
 ## Fliegt nicht los
 ### GPS?
 ### Update?
